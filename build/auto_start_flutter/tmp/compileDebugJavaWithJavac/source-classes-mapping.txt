@@ -1,0 +1,4 @@
+co/techFlow/auto_start_flutter/BuildConfig.java
+ co.techFlow.auto_start_flutter.BuildConfig
+co/techFlow/auto_start_flutter/AutoStartFlutterPlugin.java
+ co.techFlow.auto_start_flutter.AutoStartFlutterPlugin

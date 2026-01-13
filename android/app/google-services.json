@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "782687121277",
+    "project_id": "fftdxsoft-b4907",
+    "storage_bucket": "fftdxsoft-b4907.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:782687121277:android:86ddaed5a4ec307bcf6614",
+        "android_client_info": {
+          "package_name": "com.dxsoft.tracking_system"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "782687121277-iubpbcmgiuekfulacpdf60gra95jslmc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI3wDYM8xixzfBbkmqZzIynigwnEF2KO0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "782687121277-iubpbcmgiuekfulacpdf60gra95jslmc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "782687121277-cc7k79horb0dunmsfr5rq64eks0uvudr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.trackingSystem"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

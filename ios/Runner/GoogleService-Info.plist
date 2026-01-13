@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>782687121277-cc7k79horb0dunmsfr5rq64eks0uvudr.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.782687121277-cc7k79horb0dunmsfr5rq64eks0uvudr</string>
+	<key>API_KEY</key>
+	<string>AIzaSyD0FN3R6O75cE5YOh4skrRkQ1dNuhPaFb4</string>
+	<key>GCM_SENDER_ID</key>
+	<string>782687121277</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.trackingSystem</string>
+	<key>PROJECT_ID</key>
+	<string>fftdxsoft-b4907</string>
+	<key>STORAGE_BUCKET</key>
+	<string>fftdxsoft-b4907.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:782687121277:ios:1c58614a55225160cf6614</string>
+</dict>
+</plist>

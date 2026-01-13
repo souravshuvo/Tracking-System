@@ -1,0 +1,517 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.dxsoft.tracking_system"
+4    android:versionCode="16"
+5    android:versionName="1.0.16" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml
+10
+11    <queries>
+11-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:5:5-30:15
+12
+13        <!-- <intent> -->
+14        <!-- <action android:name="android.media.action.IMAGE_CAPTURE" /> -->
+15        <!-- </intent> -->
+16        <!-- If your app opens https URLs -->
+17        <intent>
+17-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:10:9-13:18
+18            <action android:name="android.intent.action.VIEW" />
+18-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:11:13-65
+18-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:11:21-62
+19
+20            <data android:scheme="https" />
+20-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:12:13-44
+20-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:12:19-41
+21        </intent>
+22        <!-- If your app makes calls -->
+23        <intent>
+23-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:15:9-18:18
+24            <action android:name="android.intent.action.DIAL" />
+24-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:16:13-65
+24-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:16:21-62
+25
+26            <data android:scheme="tel" />
+26-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:12:13-44
+26-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:12:19-41
+27        </intent>
+28        <!-- If your sends SMS messages -->
+29        <intent>
+29-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:20:9-23:18
+30            <action android:name="android.intent.action.SENDTO" />
+30-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:21:13-67
+30-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:21:21-64
+31
+32            <data android:scheme="smsto" />
+32-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:12:13-44
+32-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:12:19-41
+33        </intent>
+34        <!-- If your app sends emails -->
+35        <intent>
+35-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:25:9-28:18
+36            <action android:name="android.intent.action.SEND" />
+36-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:26:13-65
+36-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:26:21-62
+37
+38            <data android:mimeType="*/*" />
+38-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:12:13-44
+38-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:27:19-41
+39        </intent>
+40
+41        <!-- Needs to be explicitly declared on Android R+ -->
+42        <package android:name="com.google.android.apps.maps" />
+42-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User\.gradle\caches\transforms-2\files-2.1\da7adc21eb7c5208353459c52ecdf5d8\jetified-play-services-maps-18.1.0\AndroidManifest.xml:33:9-64
+42-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User\.gradle\caches\transforms-2\files-2.1\da7adc21eb7c5208353459c52ecdf5d8\jetified-play-services-maps-18.1.0\AndroidManifest.xml:33:18-61
+43    </queries>
+44
+45    <uses-permission android:name="android.permission.INTERNET" />
+45-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:33:5-66
+45-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:33:22-64
+46    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+46-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:34:5-77
+46-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:34:22-74
+47    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+47-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:35:5-84
+47-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:35:22-82
+48    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+48-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:36:5-79
+48-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:36:22-76
+49    <uses-permission android:name="android.permission.WAKE_LOCK" />
+49-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:37:5-67
+49-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:37:22-65
+50    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+50-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:38:5-81
+50-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:38:22-78
+51    <uses-permission android:name="android.permission.CAMERA" />
+51-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:39:5-65
+51-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:39:22-62
+52    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> <!-- Permissions options for the `notification` group -->
+52-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:9:5-79
+52-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:9:22-76
+53    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+53-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:11:5-77
+53-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:11:22-74
+54    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+54-->[:camera_android] D:\DX FFT\dxfft_app\build\camera_android\intermediates\library_manifest\release\AndroidManifest.xml:10:5-71
+54-->[:camera_android] D:\DX FFT\dxfft_app\build\camera_android\intermediates\library_manifest\release\AndroidManifest.xml:10:22-68
+55    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+55-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:7:5-81
+55-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:7:22-78
+56    <uses-permission android:name="android.permission.VIBRATE" />
+56-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:8:5-66
+56-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:8:22-63
+57    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+57-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:9:5-81
+57-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:9:22-78
+58    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+58-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:10:5-79
+58-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:10:22-76
+59
+60    <uses-feature
+60-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User\.gradle\caches\transforms-2\files-2.1\da7adc21eb7c5208353459c52ecdf5d8\jetified-play-services-maps-18.1.0\AndroidManifest.xml:26:5-28:35
+61        android:glEsVersion="0x00020000"
+61-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User\.gradle\caches\transforms-2\files-2.1\da7adc21eb7c5208353459c52ecdf5d8\jetified-play-services-maps-18.1.0\AndroidManifest.xml:27:9-41
+62        android:required="true" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+62-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User\.gradle\caches\transforms-2\files-2.1\da7adc21eb7c5208353459c52ecdf5d8\jetified-play-services-maps-18.1.0\AndroidManifest.xml:28:9-32
+63    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+63-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:29:5-82
+63-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:29:22-79
+64
+65    <application
+65-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:43:5-90:19
+66        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+66-->[androidx.core:core:1.8.0] C:\Users\User\.gradle\caches\transforms-2\files-2.1\93ac2372784a7a69b9f27a7cee677765\core-1.8.0\AndroidManifest.xml:24:18-86
+67        android:icon="@mipmap/ic_launcher"
+67-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:45:9-43
+68        android:label="FFT" >
+68-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:44:9-28
+69
+70        <!-- TODO: Add your Google Maps API key here -->
+71        <meta-data
+71-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:48:9-49:70
+72            android:name="com.google.android.geo.API_KEY"
+72-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:48:20-65
+73            android:value="AIzaSyCH1PZbUzmtZ8ZV7-FFgGLaxoezGu19Zwc" />
+73-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:49:13-68
+74
+75        <activity
+75-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:51:9-84:20
+76            android:name="com.dxsoft.tracking_system.MainActivity"
+76-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:52:13-67
+77            android:allowBackup="false"
+77-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:60:13-40
+78            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+78-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:57:13-163
+79            android:exported="true"
+79-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:54:13-36
+80            android:hardwareAccelerated="true"
+80-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:58:13-47
+81            android:launchMode="singleTop"
+81-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:55:13-43
+82            android:supportsPictureInPicture="true"
+82-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:53:13-52
+83            android:theme="@style/LaunchTheme"
+83-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:56:13-47
+84            android:windowSoftInputMode="adjustResize" >
+84-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:59:13-55
+85            tools:replace="android:allowBackup"
+86            tools:ignore="Instantiatable">
+87            <!--
+88                 Specifies an Android theme to apply to this Activity as soon as
+89                 the Android process has started. This theme is visible to the user
+90                 while the Flutter UI initializes. After that, this theme continues
+91                 to determine the Window background behind the Flutter UI.
+92            -->
+93            <meta-data
+93-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:67:13-70:19
+94                android:name="io.flutter.embedding.android.NormalTheme"
+94-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:68:17-72
+95                android:resource="@style/NormalTheme" />
+95-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:69:17-54
+96            <!--
+97                 Displays an Android View that continues showing the launch screen
+98                 Drawable until Flutter paints its first frame, then this splash
+99                 screen fades out. A splash screen is useful to avoid any visual
+100                 gap between the end of Android's launch screen and the painting of
+101                 Flutter's first frame.
+102            -->
+103            <meta-data
+103-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:76:13-79:19
+104                android:name="io.flutter.embedding.android.SplashScreenDrawable"
+104-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:77:17-81
+105                android:resource="@drawable/launch_background" />
+105-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:78:17-63
+106
+107            <intent-filter>
+107-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:80:13-83:29
+108                <action android:name="android.intent.action.MAIN" />
+108-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:81:17-68
+108-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:81:25-66
+109
+110                <category android:name="android.intent.category.LAUNCHER" />
+110-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:82:17-76
+110-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:82:27-74
+111            </intent-filter>
+112        </activity>
+113        <!--
+114             Don't delete the meta-data below.
+115             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java
+116        -->
+117        <meta-data
+117-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:87:9-89:33
+118            android:name="flutterEmbedding"
+118-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:88:13-44
+119            android:value="2" />
+119-->D:\DX FFT\dxfft_app\android\app\src\main\AndroidManifest.xml:89:13-30
+120
+121        <service
+121-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:14:9-17:72
+122            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingBackgroundService"
+122-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:15:13-107
+123            android:exported="false"
+123-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:16:13-37
+124            android:permission="android.permission.BIND_JOB_SERVICE" />
+124-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:17:13-69
+125        <service
+125-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:18:9-24:19
+126            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingService"
+126-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:19:13-97
+127            android:exported="false" >
+127-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:20:13-37
+128            <intent-filter>
+128-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:21:13-23:29
+129                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+129-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:22:17-78
+129-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:22:25-75
+130            </intent-filter>
+131        </service>
+132
+133        <receiver
+133-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:26:9-33:20
+134            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingReceiver"
+134-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:27:13-98
+135            android:exported="true"
+135-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:28:13-36
+136            android:permission="com.google.android.c2dm.permission.SEND" >
+136-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:29:13-73
+137            <intent-filter>
+137-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:30:13-32:29
+138                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+138-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:31:17-81
+138-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:31:25-78
+139            </intent-filter>
+140        </receiver>
+141
+142        <service
+142-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:35:9-39:19
+143            android:name="com.google.firebase.components.ComponentDiscoveryService"
+143-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:35:18-89
+144            android:directBootAware="true"
+144-->[com.google.firebase:firebase-common:20.1.2] C:\Users\User\.gradle\caches\transforms-2\files-2.1\edc51ddd1b9ba82115278f8d68ed5b47\jetified-firebase-common-20.1.2\AndroidManifest.xml:35:13-43
+145            android:exported="false" >
+145-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:55:13-37
+146            <meta-data
+146-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:36:13-38:85
+147                android:name="com.google.firebase.components:io.flutter.plugins.firebase.messaging.FlutterFirebaseAppRegistrar"
+147-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:37:17-128
+148                android:value="com.google.firebase.components.ComponentRegistrar" />
+148-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:38:17-82
+149            <meta-data
+149-->[:firebase_core] D:\DX FFT\dxfft_app\build\firebase_core\intermediates\library_manifest\release\AndroidManifest.xml:9:13-11:85
+150                android:name="com.google.firebase.components:io.flutter.plugins.firebase.core.FlutterFirebaseCoreRegistrar"
+150-->[:firebase_core] D:\DX FFT\dxfft_app\build\firebase_core\intermediates\library_manifest\release\AndroidManifest.xml:10:17-124
+151                android:value="com.google.firebase.components.ComponentRegistrar" />
+151-->[:firebase_core] D:\DX FFT\dxfft_app\build\firebase_core\intermediates\library_manifest\release\AndroidManifest.xml:11:17-82
+152            <meta-data
+152-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:56:13-58:85
+153                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+153-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:57:17-119
+154                android:value="com.google.firebase.components.ComponentRegistrar" />
+154-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:58:17-82
+155            <meta-data
+155-->[com.google.firebase:firebase-datatransport:18.1.6] C:\Users\User\.gradle\caches\transforms-2\files-2.1\32136d738ec9929ccf426b6e3a8f63ed\jetified-firebase-datatransport-18.1.6\AndroidManifest.xml:28:13-30:85
+156                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+156-->[com.google.firebase:firebase-datatransport:18.1.6] C:\Users\User\.gradle\caches\transforms-2\files-2.1\32136d738ec9929ccf426b6e3a8f63ed\jetified-firebase-datatransport-18.1.6\AndroidManifest.xml:29:17-115
+157                android:value="com.google.firebase.components.ComponentRegistrar" />
+157-->[com.google.firebase:firebase-datatransport:18.1.6] C:\Users\User\.gradle\caches\transforms-2\files-2.1\32136d738ec9929ccf426b6e3a8f63ed\jetified-firebase-datatransport-18.1.6\AndroidManifest.xml:30:17-82
+158            <meta-data
+158-->[com.google.firebase:firebase-installations:17.0.3] C:\Users\User\.gradle\caches\transforms-2\files-2.1\9bdb1c59c47c166ac8f1cefd28e61c0c\jetified-firebase-installations-17.0.3\AndroidManifest.xml:18:13-20:85
+159                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+159-->[com.google.firebase:firebase-installations:17.0.3] C:\Users\User\.gradle\caches\transforms-2\files-2.1\9bdb1c59c47c166ac8f1cefd28e61c0c\jetified-firebase-installations-17.0.3\AndroidManifest.xml:19:17-127
+160                android:value="com.google.firebase.components.ComponentRegistrar" />
+160-->[com.google.firebase:firebase-installations:17.0.3] C:\Users\User\.gradle\caches\transforms-2\files-2.1\9bdb1c59c47c166ac8f1cefd28e61c0c\jetified-firebase-installations-17.0.3\AndroidManifest.xml:20:17-82
+161        </service>
+162
+163        <provider
+163-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:41:9-45:38
+164            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingInitProvider"
+164-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:42:13-102
+165            android:authorities="com.dxsoft.tracking_system.flutterfirebasemessaginginitprovider"
+165-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:43:13-88
+166            android:exported="false"
+166-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:44:13-37
+167            android:initOrder="99" />
+167-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:45:13-35
+168
+169        <service
+169-->[:geolocator_android] D:\DX FFT\dxfft_app\build\geolocator_android\intermediates\library_manifest\release\AndroidManifest.xml:10:9-14:56
+170            android:name="com.baseflow.geolocator.GeolocatorLocationService"
+170-->[:geolocator_android] D:\DX FFT\dxfft_app\build\geolocator_android\intermediates\library_manifest\release\AndroidManifest.xml:11:13-77
+171            android:enabled="true"
+171-->[:geolocator_android] D:\DX FFT\dxfft_app\build\geolocator_android\intermediates\library_manifest\release\AndroidManifest.xml:12:13-35
+172            android:exported="false"
+172-->[:geolocator_android] D:\DX FFT\dxfft_app\build\geolocator_android\intermediates\library_manifest\release\AndroidManifest.xml:13:13-37
+173            android:foregroundServiceType="location" />
+173-->[:geolocator_android] D:\DX FFT\dxfft_app\build\geolocator_android\intermediates\library_manifest\release\AndroidManifest.xml:14:13-53
+174
+175        <receiver
+175-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:14:9-16:40
+176            android:name="com.dexterous.flutterlocalnotifications.ActionBroadcastReceiver"
+176-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:15:13-91
+177            android:exported="false" />
+177-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:16:13-37
+178        <receiver
+178-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:17:9-19:40
+179            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationReceiver"
+179-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:18:13-97
+180            android:exported="false" />
+180-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:19:13-37
+181        <receiver
+181-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:20:9-29:20
+182            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationBootReceiver"
+182-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:21:13-101
+183            android:exported="false" >
+183-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:22:13-37
+184            <intent-filter>
+184-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:23:13-28:29
+185                <action android:name="android.intent.action.BOOT_COMPLETED" />
+185-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:24:17-79
+185-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:24:25-76
+186                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+186-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:25:17-84
+186-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:25:25-81
+187                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+187-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:26:17-82
+187-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:26:25-79
+188                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+188-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:27:17-82
+188-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:27:25-79
+189            </intent-filter>
+190        </receiver>
+191
+192        <activity
+192-->[:url_launcher_android] D:\DX FFT\dxfft_app\build\url_launcher_android\intermediates\library_manifest\release\AndroidManifest.xml:8:9-11:74
+193            android:name="io.flutter.plugins.urllauncher.WebViewActivity"
+193-->[:url_launcher_android] D:\DX FFT\dxfft_app\build\url_launcher_android\intermediates\library_manifest\release\AndroidManifest.xml:9:13-74
+194            android:exported="false"
+194-->[:url_launcher_android] D:\DX FFT\dxfft_app\build\url_launcher_android\intermediates\library_manifest\release\AndroidManifest.xml:10:13-37
+195            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+195-->[:url_launcher_android] D:\DX FFT\dxfft_app\build\url_launcher_android\intermediates\library_manifest\release\AndroidManifest.xml:11:13-71
+196
+197        <service
+197-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:12:9-16:44
+198            android:name="id.flutter.flutter_background_service.BackgroundService"
+198-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:13:13-83
+199            android:enabled="true"
+199-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:14:13-35
+200            android:exported="true"
+200-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:15:13-36
+201            android:stopWithTask="false" />
+201-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:16:13-41
+202
+203        <receiver
+203-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:18:9-21:39
+204            android:name="id.flutter.flutter_background_service.WatchdogReceiver"
+204-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:19:13-82
+205            android:enabled="true"
+205-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:20:13-35
+206            android:exported="true" />
+206-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:21:13-36
+207        <receiver
+207-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:22:9-30:20
+208            android:name="id.flutter.flutter_background_service.BootReceiver"
+208-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:23:13-78
+209            android:enabled="true"
+209-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:24:13-35
+210            android:exported="true" >
+210-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:25:13-36
+211            <intent-filter>
+211-->[:flutter_background_service_android] D:\DX FFT\dxfft_app\build\flutter_background_service_android\intermediates\library_manifest\release\AndroidManifest.xml:26:13-29:29
+212                <action android:name="android.intent.action.BOOT_COMPLETED" />
+212-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:24:17-79
+212-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:24:25-76
+213                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+213-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:26:17-82
+213-->[:flutter_local_notifications] D:\DX FFT\dxfft_app\build\flutter_local_notifications\intermediates\library_manifest\release\AndroidManifest.xml:26:25-79
+214            </intent-filter>
+215        </receiver>
+216
+217        <service
+217-->[:location] D:\DX FFT\dxfft_app\build\location\intermediates\library_manifest\release\AndroidManifest.xml:11:9-15:56
+218            android:name="com.lyokone.location.FlutterLocationService"
+218-->[:location] D:\DX FFT\dxfft_app\build\location\intermediates\library_manifest\release\AndroidManifest.xml:12:13-71
+219            android:enabled="true"
+219-->[:location] D:\DX FFT\dxfft_app\build\location\intermediates\library_manifest\release\AndroidManifest.xml:13:13-35
+220            android:exported="false"
+220-->[:location] D:\DX FFT\dxfft_app\build\location\intermediates\library_manifest\release\AndroidManifest.xml:14:13-37
+221            android:foregroundServiceType="location" />
+221-->[:location] D:\DX FFT\dxfft_app\build\location\intermediates\library_manifest\release\AndroidManifest.xml:15:13-53
+222
+223        <uses-library
+223-->[androidx.window:window:1.0.0-beta04] C:\Users\User\.gradle\caches\transforms-2\files-2.1\eec814093a2a33cfde921d72b99373b8\jetified-window-1.0.0-beta04\AndroidManifest.xml:25:9-27:40
+224            android:name="androidx.window.extensions"
+224-->[androidx.window:window:1.0.0-beta04] C:\Users\User\.gradle\caches\transforms-2\files-2.1\eec814093a2a33cfde921d72b99373b8\jetified-window-1.0.0-beta04\AndroidManifest.xml:26:13-54
+225            android:required="false" />
+225-->[androidx.window:window:1.0.0-beta04] C:\Users\User\.gradle\caches\transforms-2\files-2.1\eec814093a2a33cfde921d72b99373b8\jetified-window-1.0.0-beta04\AndroidManifest.xml:27:13-37
+226        <uses-library
+226-->[androidx.window:window:1.0.0-beta04] C:\Users\User\.gradle\caches\transforms-2\files-2.1\eec814093a2a33cfde921d72b99373b8\jetified-window-1.0.0-beta04\AndroidManifest.xml:28:9-30:40
+227            android:name="androidx.window.sidecar"
+227-->[androidx.window:window:1.0.0-beta04] C:\Users\User\.gradle\caches\transforms-2\files-2.1\eec814093a2a33cfde921d72b99373b8\jetified-window-1.0.0-beta04\AndroidManifest.xml:29:13-51
+228            android:required="false" /> <!-- Needs to be explicitly declared on P+ -->
+228-->[androidx.window:window:1.0.0-beta04] C:\Users\User\.gradle\caches\transforms-2\files-2.1\eec814093a2a33cfde921d72b99373b8\jetified-window-1.0.0-beta04\AndroidManifest.xml:30:13-37
+229        <uses-library
+229-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User\.gradle\caches\transforms-2\files-2.1\da7adc21eb7c5208353459c52ecdf5d8\jetified-play-services-maps-18.1.0\AndroidManifest.xml:39:9-41:40
+230            android:name="org.apache.http.legacy"
+230-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User\.gradle\caches\transforms-2\files-2.1\da7adc21eb7c5208353459c52ecdf5d8\jetified-play-services-maps-18.1.0\AndroidManifest.xml:40:13-50
+231            android:required="false" />
+231-->[com.google.android.gms:play-services-maps:18.1.0] C:\Users\User\.gradle\caches\transforms-2\files-2.1\da7adc21eb7c5208353459c52ecdf5d8\jetified-play-services-maps-18.1.0\AndroidManifest.xml:41:13-37
+232
+233        <receiver
+233-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:32:9-39:20
+234            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+234-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:33:13-78
+235            android:exported="true"
+235-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:34:13-36
+236            android:permission="com.google.android.c2dm.permission.SEND" >
+236-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:35:13-73
+237            <intent-filter>
+237-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:30:13-32:29
+238                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+238-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:31:17-81
+238-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:31:25-78
+239            </intent-filter>
+240        </receiver>
+241        <!--
+242             FirebaseMessagingService performs security checks at runtime,
+243             but set to not exported to explicitly avoid allowing another app to call it.
+244        -->
+245        <service
+245-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:45:9-52:19
+246            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+246-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:46:13-82
+247            android:directBootAware="true"
+247-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:47:13-43
+248            android:exported="false" >
+248-->[com.google.firebase:firebase-messaging:23.0.8] C:\Users\User\.gradle\caches\transforms-2\files-2.1\6e053dab5fd19aa452fb8d78570165e4\jetified-firebase-messaging-23.0.8\AndroidManifest.xml:48:13-37
+249            <intent-filter android:priority="-500" >
+249-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:21:13-23:29
+250                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+250-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:22:17-78
+250-->[:firebase_messaging] D:\DX FFT\dxfft_app\build\firebase_messaging\intermediates\library_manifest\release\AndroidManifest.xml:22:25-75
+251            </intent-filter>
+252        </service>
+253
+254        <provider
+254-->[com.google.firebase:firebase-common:20.1.2] C:\Users\User\.gradle\caches\transforms-2\files-2.1\edc51ddd1b9ba82115278f8d68ed5b47\jetified-firebase-common-20.1.2\AndroidManifest.xml:26:9-31:39
+255            android:name="com.google.firebase.provider.FirebaseInitProvider"
+255-->[com.google.firebase:firebase-common:20.1.2] C:\Users\User\.gradle\caches\transforms-2\files-2.1\edc51ddd1b9ba82115278f8d68ed5b47\jetified-firebase-common-20.1.2\AndroidManifest.xml:27:13-77
+256            android:authorities="com.dxsoft.tracking_system.firebaseinitprovider"
+256-->[com.google.firebase:firebase-common:20.1.2] C:\Users\User\.gradle\caches\transforms-2\files-2.1\edc51ddd1b9ba82115278f8d68ed5b47\jetified-firebase-common-20.1.2\AndroidManifest.xml:28:13-72
+257            android:directBootAware="true"
+257-->[com.google.firebase:firebase-common:20.1.2] C:\Users\User\.gradle\caches\transforms-2\files-2.1\edc51ddd1b9ba82115278f8d68ed5b47\jetified-firebase-common-20.1.2\AndroidManifest.xml:29:13-43
+258            android:exported="false"
+258-->[com.google.firebase:firebase-common:20.1.2] C:\Users\User\.gradle\caches\transforms-2\files-2.1\edc51ddd1b9ba82115278f8d68ed5b47\jetified-firebase-common-20.1.2\AndroidManifest.xml:30:13-37
+259            android:initOrder="100" />
+259-->[com.google.firebase:firebase-common:20.1.2] C:\Users\User\.gradle\caches\transforms-2\files-2.1\edc51ddd1b9ba82115278f8d68ed5b47\jetified-firebase-common-20.1.2\AndroidManifest.xml:31:13-36
+260
+261        <activity
+261-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\User\.gradle\caches\transforms-2\files-2.1\f2fe2dc58352f9e03a6c5d7da832f778\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+262            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+262-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\User\.gradle\caches\transforms-2\files-2.1\f2fe2dc58352f9e03a6c5d7da832f778\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+263            android:exported="false"
+263-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\User\.gradle\caches\transforms-2\files-2.1\f2fe2dc58352f9e03a6c5d7da832f778\jetified-play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+264            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+264-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\User\.gradle\caches\transforms-2\files-2.1\f2fe2dc58352f9e03a6c5d7da832f778\jetified-play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+265
+266        <meta-data
+266-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\User\.gradle\caches\transforms-2\files-2.1\f6e39412309a963bd72cf047de478c1a\jetified-play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+267            android:name="com.google.android.gms.version"
+267-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\User\.gradle\caches\transforms-2\files-2.1\f6e39412309a963bd72cf047de478c1a\jetified-play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+268            android:value="@integer/google_play_services_version" />
+268-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\User\.gradle\caches\transforms-2\files-2.1\f6e39412309a963bd72cf047de478c1a\jetified-play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+269
+270        <service
+270-->[com.google.android.datatransport:transport-backend-cct:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\a579e47ca482c0263360a81fbaa466a7\jetified-transport-backend-cct-3.1.7\AndroidManifest.xml:29:9-35:19
+271            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+271-->[com.google.android.datatransport:transport-backend-cct:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\a579e47ca482c0263360a81fbaa466a7\jetified-transport-backend-cct-3.1.7\AndroidManifest.xml:30:13-103
+272            android:exported="false" >
+272-->[com.google.android.datatransport:transport-backend-cct:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\a579e47ca482c0263360a81fbaa466a7\jetified-transport-backend-cct-3.1.7\AndroidManifest.xml:31:13-37
+273            <meta-data
+273-->[com.google.android.datatransport:transport-backend-cct:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\a579e47ca482c0263360a81fbaa466a7\jetified-transport-backend-cct-3.1.7\AndroidManifest.xml:32:13-34:39
+274                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+274-->[com.google.android.datatransport:transport-backend-cct:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\a579e47ca482c0263360a81fbaa466a7\jetified-transport-backend-cct-3.1.7\AndroidManifest.xml:33:17-94
+275                android:value="cct" />
+275-->[com.google.android.datatransport:transport-backend-cct:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\a579e47ca482c0263360a81fbaa466a7\jetified-transport-backend-cct-3.1.7\AndroidManifest.xml:34:17-36
+276        </service>
+277        <service
+277-->[com.google.android.datatransport:transport-runtime:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\b7ba59fc8ff3c1cd701cae4bfc8e6e4e\jetified-transport-runtime-3.1.7\AndroidManifest.xml:26:9-30:19
+278            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+278-->[com.google.android.datatransport:transport-runtime:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\b7ba59fc8ff3c1cd701cae4bfc8e6e4e\jetified-transport-runtime-3.1.7\AndroidManifest.xml:27:13-117
+279            android:exported="false"
+279-->[com.google.android.datatransport:transport-runtime:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\b7ba59fc8ff3c1cd701cae4bfc8e6e4e\jetified-transport-runtime-3.1.7\AndroidManifest.xml:28:13-37
+280            android:permission="android.permission.BIND_JOB_SERVICE" >
+280-->[com.google.android.datatransport:transport-runtime:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\b7ba59fc8ff3c1cd701cae4bfc8e6e4e\jetified-transport-runtime-3.1.7\AndroidManifest.xml:29:13-69
+281        </service>
+282
+283        <receiver
+283-->[com.google.android.datatransport:transport-runtime:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\b7ba59fc8ff3c1cd701cae4bfc8e6e4e\jetified-transport-runtime-3.1.7\AndroidManifest.xml:32:9-34:40
+284            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+284-->[com.google.android.datatransport:transport-runtime:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\b7ba59fc8ff3c1cd701cae4bfc8e6e4e\jetified-transport-runtime-3.1.7\AndroidManifest.xml:33:13-132
+285            android:exported="false" />
+285-->[com.google.android.datatransport:transport-runtime:3.1.7] C:\Users\User\.gradle\caches\transforms-2\files-2.1\b7ba59fc8ff3c1cd701cae4bfc8e6e4e\jetified-transport-runtime-3.1.7\AndroidManifest.xml:34:13-37
+286    </application>
+287
+288</manifest>
